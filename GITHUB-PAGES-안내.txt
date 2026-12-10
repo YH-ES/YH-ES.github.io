@@ -1,0 +1,20 @@
+웨딩 청첩장 - GitHub Pages 배포 안내
+
+1. ZIP 압축을 풉니다.
+2. 압축을 푼 폴더 안의 파일 전체를 GitHub 저장소(wedding-invitation) 최상위(root)에 업로드합니다.
+   index.html은 반드시 저장소 최상위에 있어야 합니다.
+3. GitHub 저장소 > Settings > Pages에서
+   Source: Deploy from a branch
+   Branch: main
+   Folder: / (root)
+   를 선택하고 Save 합니다.
+4. GitHub 사용자명이 YOUR-GITHUB-USERNAME과 다르면 index.html 및 current-index.html의
+   아래 미리보기 주소 2곳을 실제 주소로 바꿔 주세요.
+   https://YOUR-GITHUB-USERNAME.github.io/wedding-invitation/
+   https://YOUR-GITHUB-USERNAME.github.io/wedding-invitation/thumbnail.jpg
+
+참고:
+- 사이트 화면은 GitHub Pages에서 정적 호스팅됩니다.
+- Google Apps Script로 연결된 갤러리/사진 업로드 기능은 기존 스크립트와 Google Drive 권한에 의존합니다.
+- 실제 배포 후 갤러리 조회와 사진 업로드는 휴대폰에서 각각 테스트해 주세요.
+- 저장소를 Public으로 만들면 HTML 소스와 포함된 이미지/음악 파일도 공개됩니다.
